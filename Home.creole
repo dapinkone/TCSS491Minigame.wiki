@@ -1,0 +1,67 @@
+Welcome to the TCSS491Minigame wiki!
+
+Puzzle platformer
+* ~~ability to set gravity to up/down/left/right~~
+* blocks
+** ✔DONE Falling: (canfall, collision)
+CLOSED: [2023-02-01 Wed 15:31]
+** ✔DONE Stationary: and blocks that stick(!canfall, collision)
+CLOSED: [2023-02-01 Wed 15:31]
+** TODO Phantom: (!canfall, timed opacity, timed collision)
+** TODO Movable: Player can push block(collision, !heavy)
+** TODO Moving: timed movement horizontally/vertically
+* mechanics
+** collision
+*** TODO between blocks
+*** INWK between blocks and player
+*** INWK player can fall/jump
+**** TODO 
+** jumps
+*** TODO variable jump (jump apex adjusts based on keyup)
+*** TODO coyote timer 
+*** TODO jump buffer ( still jumps if player presses just before landing )
+*** TODO ledge hop?
+*** TODO Pause on loss of focus
+* upgrades:
+** powers:
+*** TODO increase in x speed(max speed?)
+*** TODO double jump
+*** TODO dash
+*** TODO glide/float
+*** TODO walljump?
+* HUD
+** display of
+*** TODO powers got
+*** TODO cooldowns
+*** TODO best time
+*** TODO current time
+* Map design:
+** some levels vertical, some horizontal
+
+------------------
+* DONE: Need to fix collision(wall walking, x velocity sticking)
+* TODO Fixed x-velocity collision issues. Still sticks on upper boundary between two blocks, and causes issues between falling blocks.
+* More level design to finish out tutorial.
+* Level select after tutorial A la megaman.
+* post-tutorial levels: power unlocks
+** miniboss per post-tutorial level?
+** Main boss
+
+* Arrows or other attack.
+
+* blocks:
+** phantom blocks.
+** turrets
+** death & respawn, death blocks/spikes
+
+* powerups
+** energy mechanic
+** powerup swap?
+
+* story (npc?)
+* storypoints on maps?
+
+
+Story Notes:
+We begin with a block / industrial theme in the early game, and progress into an earth / forest theme, then a sky, and finally a space stage. My main character is an archer who has been imprisoned, and it looking to make his escape from the depths. 
+Working Title: Archer's Escape
